@@ -76,6 +76,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
@@ -90,6 +91,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
@@ -102,6 +104,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
@@ -127,6 +130,8 @@
     <ClInclude Include="AboutDialog.h" />
     <ClInclude Include="AppInfo.h" />
     <ClInclude Include="framework.h" />
+    <ClInclude Include="HelpDialog.h" />
+    <ClInclude Include="LIB\LS WIN Debug.h" />
     <ClInclude Include="LS_AssetManager.h" />
     <ClInclude Include="MainWindow.h" />
     <ClInclude Include="Resource.h" />
@@ -134,6 +139,8 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="AboutDialog.cpp" />
+    <ClCompile Include="HelpDialog.cpp" />
+    <ClCompile Include="LIB\LS WIN Debug.cpp" />
     <ClCompile Include="LS_AssetManager.cpp" />
     <ClCompile Include="MainWindow.cpp" />
   </ItemGroup>
@@ -142,8 +149,7 @@
   </ItemGroup>
   <ItemGroup>
     <Image Include="AvatarPrincess.bmp" />
-    <Image Include="AvatarPrincess200w.bmp" />
-    <Image Include="bitmap1.bmp" />
+    <Image Include="AvatarPrincess.ico" />
     <Image Include="LS_AssetManager.ico" />
     <Image Include="small.ico" />
   </ItemGroup>

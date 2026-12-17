@@ -1,6 +1,7 @@
 #include "framework.h"
 #include "MainWindow.h"
 #include "AboutDialog.h"
+#include "HelpDialog.h"
 #include "AppInfo.h"
 #include "resource.h"
 
@@ -27,6 +28,12 @@ namespace {
 			{
 				const auto instance = reinterpret_cast<HINSTANCE>(GetWindowLongPtrW(window, GWLP_HINSTANCE));
 				ShowAboutDialog(instance, window);
+				return 0;
+			}
+			case MENU_HELP:
+			{
+				const auto instance = reinterpret_cast<HINSTANCE>(GetWindowLongPtrW(window, GWLP_HINSTANCE));
+				ShowHelpDialog(instance, window);
 				return 0;
 			}
 

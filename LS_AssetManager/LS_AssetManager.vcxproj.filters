@@ -36,6 +36,12 @@
     <ClInclude Include="MainWindow.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="LIB\LS WIN Debug.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="HelpDialog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="LS_AssetManager.cpp">
@@ -45,6 +51,12 @@
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="MainWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LIB\LS WIN Debug.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="HelpDialog.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
@@ -60,13 +72,10 @@
     <Image Include="LS_AssetManager.ico">
       <Filter>Resource Files</Filter>
     </Image>
-    <Image Include="AvatarPrincess200w.bmp">
-      <Filter>Resource Files</Filter>
-    </Image>
-    <Image Include="bitmap1.bmp">
-      <Filter>Resource Files</Filter>
-    </Image>
     <Image Include="AvatarPrincess.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="AvatarPrincess.ico">
       <Filter>Resource Files</Filter>
     </Image>
   </ItemGroup>
