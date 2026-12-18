@@ -128,7 +128,10 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="AboutDialog.h" />
+    <ClInclude Include="AppConfig.h" />
     <ClInclude Include="AppInfo.h" />
+    <ClInclude Include="ConfigDialog.h" />
+    <ClInclude Include="DeleteUnused.h" />
     <ClInclude Include="framework.h" />
     <ClInclude Include="HelpDialog.h" />
     <ClInclude Include="LIB\LS WIN Debug.h" />
@@ -139,6 +142,9 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="AboutDialog.cpp" />
+    <ClCompile Include="AppConfig.cpp" />
+    <ClCompile Include="ConfigDialog.cpp" />
+    <ClCompile Include="DeleteUnused.cpp" />
     <ClCompile Include="HelpDialog.cpp" />
     <ClCompile Include="LIB\LS WIN Debug.cpp" />
     <ClCompile Include="LS_AssetManager.cpp" />

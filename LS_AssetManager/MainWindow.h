@@ -1,5 +1,8 @@
+/* MainWindow.h */
 #pragma once
 
 #include <Windows.h>
 
-[[nodiscard]] HWND CreateMainWindow(HINSTANCE instance, int showCommand);
+struct AppConfig;
+
+[[nodiscard]] HWND CreateMainWindow(HINSTANCE instance, int showCommand, AppConfig& config);

@@ -1,10 +1,9 @@
-/*
-* TODO:
-*
-*/
+/* LS_AssetManager.cpp */
+
 
 #include "framework.h"
 #include <cstdlib>
+#include "AppConfig.h"
 #include "MainWindow.h"
 #include "resource.h"
 
@@ -16,7 +15,13 @@ int APIENTRY wWinMain(
 	UNREFERENCED_PARAMETER(previousInstance);
 	UNREFERENCED_PARAMETER(commandLine);
 
-	const HWND mainWindow = CreateMainWindow(instance, showCommand);
+	AppConfig config;
+
+	if (!LoadAppConfig(config)) {
+		MessageBoxW(nullptr, L"Could not read LSAM.cfg. Using default settings.", L"LS Asset Manager", MB_OK | MB_ICONWARNING);
+	}
+
+	const HWND mainWindow = CreateMainWindow(instance, showCommand, config);
 	if (!mainWindow) {
 		return EXIT_FAILURE;
 	}
@@ -27,8 +32,7 @@ int APIENTRY wWinMain(
 	BOOL result;
 
 	while ((result = GetMessageW(&message, nullptr, 0, 0)) > 0) {
-		if (accelerators &&
-			TranslateAcceleratorW(mainWindow, accelerators, &message)) {
+		if (accelerators && TranslateAcceleratorW(mainWindow, accelerators, &message)) {
 			continue;
 		}
 
@@ -36,9 +40,5 @@ int APIENTRY wWinMain(
 		DispatchMessageW(&message);
 	}
 
-	if (result == -1) {
-		return EXIT_FAILURE;
-	}
-
-	return static_cast<int>(message.wParam);
+	return result == -1 ? EXIT_FAILURE : static_cast<int>(message.wParam);
 }

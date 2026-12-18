@@ -1,3 +1,4 @@
+/* HelpDialog.cpp */
 #include "framework.h"
 #include "HelpDialog.h"
 #include "resource.h"

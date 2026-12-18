@@ -1,3 +1,4 @@
+/* HelpDialog.h */
 #pragma once
 
 #include <Windows.h>
