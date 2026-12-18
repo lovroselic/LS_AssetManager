@@ -3,7 +3,7 @@
 
 #include <tchar.h>
 
-#define VERSION _T("v0.5.0")
+#define VERSION _T("v0.5.1")
 #define TITLE   _T("LS Asset Manager")
 #define NAME    TITLE _T(" ") VERSION
 

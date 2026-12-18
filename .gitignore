@@ -1,0 +1,37 @@
+# Visual Studio caches and local settings
+.vs/
+*.vsidx
+*.opendb
+*.VC.db
+*.ipch
+*.user
+*.suo
+*.aps
+
+# Build output directories
+[Dd]ebug/
+[Rr]elease/
+
+# Build intermediates generated outside those directories
+*.obj
+*.pch
+*.pdb
+*.idb
+*.ilk
+*.tlog
+*.iobj
+*.ipdb
+
+# Additional build directories
+x64/
+x86/
+[Aa][Rr][Mm]64/
+
+# Additional Visual Studio artifacts
+*.VC.db-shm
+*.VC.db-wal
+*.VC.opendb
+*.VC.VC.opendb
+*.sdf
+*.ncb
+*.lastbuildstate
